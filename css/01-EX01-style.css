@@ -1,0 +1,109 @@
+.arena-login {
+    display: flex;
+    height: 100vh;
+    background-color: #001f3f; 
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+
+.bloco-gol {
+    width: 50%;
+    padding: 10% 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #003566; 
+}
+
+.titulo-campeonato {
+    font-size: 44px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.subtitulo-campeonato {
+    font-size: 20px;
+    color: #cce3f3;
+    line-height: 1.6;
+}
+
+.bloco-formulario {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0e1dd;
+    color: #000;
+}
+
+.caixa-tatica {
+    width: 80%;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.camisa-email,
+.camisa-senha {
+    display: block;
+    width: 90%;
+    margin: 12px auto;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.botao-entrar-em-campo {
+    display: block;
+    width: 95%;
+    margin: 14px auto;
+    padding: 14px;
+    background-color: #0077b6; 
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao-entrar-em-campo:hover {
+    background-color: #023e8a;
+}
+
+.link-perdeu-senha {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #0077b6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao-novo-time {
+    display: block;
+    width: 60%;
+    margin: 20px auto;
+    padding: 14px;
+    background-color: #ffd60a; 
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.mensagem-time {
+    margin-top: 10%;
+    text-align: center;
+    color: #495057;
+    font-size: 16px;
+}
